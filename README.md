@@ -37,3 +37,5 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Part 1: Completed
 ## Part 2: UI & Routes (Completed)
+
+## Backend: Part 1 & 2 (Completed)
