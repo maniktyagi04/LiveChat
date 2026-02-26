@@ -137,7 +137,7 @@ Visit:
 
 http://localhost:3000
 
-___
+---
 
 🌍 Production Build
 
@@ -146,7 +146,7 @@ To run a production build:
 npm run build
 npm start
 
-___
+---
 
 📈 Development Progress
 
@@ -164,6 +164,8 @@ ___
 
 🚧 Future enhancements ongoing
 
+---
+
 🎯 Engineering Focus
 
 This project demonstrates:
@@ -180,6 +182,8 @@ Production-grade UI patterns
 
 Clean architectural decisions
 
+---
+
 🔮 Future Enhancements
 
 Group Conversations
@@ -193,11 +197,3 @@ Push Notifications
 Performance optimization for large message history
 
 Pagination & virtualization
-
-👤 Author
-
-Manik Tyagi
-Full Stack Developer
-Specializing in MERN + Real-Time Systems
-
-The development overlay (Next.js dev indicator) does not appear in production.
